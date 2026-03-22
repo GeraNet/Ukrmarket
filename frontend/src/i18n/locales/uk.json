@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Головна",
+    "products": "Товари",
+    "createProduct": "Додати товар",
+    "profile": "Профіль",
+    "myProducts": "Мої товари",
+    "login": "Вход",
+    "logout": "Вихід",
+    "register": "Реєстрація",
+    "language": "Мова"
+  },
+  "home": {
+    "title": "UkrMarket - Маркетплейс українців у Німеччині",
+    "subtitle": "Купуйте і продавайте товари серед своєї громади",
+    "searchPlaceholder": "Пошук товарів...",
+    "search": "Пошук",
+    "categories": "Категорії"
+  },
+  "auth": {
+    "username": "Ім'я користувача",
+    "password": "Пароль",
+    "login": "Вход",
+    "register": "Реєстрація",
+    "createAccount": "Створити акаунт",
+    "alreadyHaveAccount": "Вже маєте акаунт?",
+    "noAccount": "Ще немає акаунту?",
+    "passwordRequired": "Пароль необхідний",
+    "minLength": "Мінімум 6 символів",
+    "success": "Успішно!",
+    "error": "Помилка"
+  },
+  "product": {
+    "title": "Назва товару",
+    "description": "Опис",
+    "price": "Ціна",
+    "currency": "Валюта",
+    "category": "Категорія",
+    "photos": "Фото (мінімум 1)",
+    "telegram": "Нік Telegram",
+    "city": "Місто",
+    "add": "Додати товар",
+    "edit": "Редагувати",
+    "delete": "Видалити",
+    "view": "Переглядів",
+    "seller": "Продавець",
+    "contactSeller": "Написати продавцю",
+    "payment": "Способи оплати"
+  },
+  "payment": {
+    "title": "Способи оплати",
+    "cash": "Готівкою",
+    "cashCity": "Місто для готівки",
+    "monobank": "Monobank",
+    "monobankLink": "Посилання Monobank",
+    "paypal": "PayPal",
+    "paypalLink": "Посилання PayPal",
+    "other": "Інший спосіб",
+    "otherLink": "Посилання"
+  },
+  "footer": {
+    "privacy": "Приватність",
+    "impressum": "Реквізити",
+    "contact": "Контакт",
+    "telegram": "Телеграм"
+  },
+  "errors": {
+    "fieldRequired": "Поле обов'язкове",
+    "invalidEmail": "Неправильна електронна пошта",
+    "passwordMismatch": "Паролі не збігаються",
+    "userExists": "Користувач вже існує",
+    "invalidCredentials": "Невірні облікові дані",
+    "notAuthorized": "Не авторизовані",
+    "notFound": "Не знайдено"
+  }
+}

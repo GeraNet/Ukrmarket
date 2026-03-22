@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "products": "Produkte",
+    "createProduct": "Produkt hinzufügen",
+    "profile": "Profil",
+    "myProducts": "Meine Produkte",
+    "login": "Anmelden",
+    "logout": "Abmelden",
+    "register": "Registrieren",
+    "language": "Sprache"
+  },
+  "home": {
+    "title": "UkrMarket - Marktplatz für Ukrainer in Deutschland",
+    "subtitle": "Kaufen und verkaufen Sie Produkte innerhalb Ihrer Gemeinde",
+    "searchPlaceholder": "Produkte suchen...",
+    "search": "Suchen",
+    "categories": "Kategorien"
+  },
+  "auth": {
+    "username": "Benutzername",
+    "password": "Passwort",
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "createAccount": "Konto erstellen",
+    "alreadyHaveAccount": "Sie haben bereits ein Konto?",
+    "noAccount": "Haben Sie noch kein Konto?",
+    "passwordRequired": "Passwort ist erforderlich",
+    "minLength": "Mindestens 6 Zeichen",
+    "success": "Erfolg!",
+    "error": "Fehler"
+  },
+  "product": {
+    "title": "Produktname",
+    "description": "Beschreibung",
+    "price": "Preis",
+    "currency": "Währung",
+    "category": "Kategorie",
+    "photos": "Fotos (mindestens 1)",
+    "telegram": "Telegram-Spitzname",
+    "city": "Stadt",
+    "add": "Produkt hinzufügen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "view": "Ansichten",
+    "seller": "Verkäufer",
+    "contactSeller": "Verkäufer kontaktieren",
+    "payment": "Zahlungsmethoden"
+  },
+  "payment": {
+    "title": "Zahlungsmethoden",
+    "cash": "Bargeld",
+    "cashCity": "Stadt für Bargeld",
+    "monobank": "Monobank",
+    "monobankLink": "Monobank-Link",
+    "paypal": "PayPal",
+    "paypalLink": "PayPal-Link",
+    "other": "Andere Methode",
+    "otherLink": "Link"
+  },
+  "footer": {
+    "privacy": "Datenschutz",
+    "impressum": "Impressum",
+    "contact": "Kontakt",
+    "telegram": "Telegram"
+  },
+  "errors": {
+    "fieldRequired": "Feld ist erforderlich",
+    "invalidEmail": "Ungültige E-Mail",
+    "passwordMismatch": "Passwörter stimmen nicht überein",
+    "userExists": "Benutzer existiert bereits",
+    "invalidCredentials": "Ungültige Anmeldeinformationen",
+    "notAuthorized": "Nicht autorisiert",
+    "notFound": "Nicht gefunden"
+  }
+}

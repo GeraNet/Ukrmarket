@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "createProduct": "Add Product",
+    "profile": "Profile",
+    "myProducts": "My Products",
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "language": "Language"
+  },
+  "home": {
+    "title": "UkrMarket - Marketplace for Ukrainians in Germany",
+    "subtitle": "Buy and sell products within your community",
+    "searchPlaceholder": "Search products...",
+    "search": "Search",
+    "categories": "Categories"
+  },
+  "auth": {
+    "username": "Username",
+    "password": "Password",
+    "login": "Login",
+    "register": "Register",
+    "createAccount": "Create Account",
+    "alreadyHaveAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "passwordRequired": "Password is required",
+    "minLength": "Minimum 6 characters",
+    "success": "Success!",
+    "error": "Error"
+  },
+  "product": {
+    "title": "Product Name",
+    "description": "Description",
+    "price": "Price",
+    "currency": "Currency",
+    "category": "Category",
+    "photos": "Photos (minimum 1)",
+    "telegram": "Telegram Nickname",
+    "city": "City",
+    "add": "Add Product",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "Views",
+    "seller": "Seller",
+    "contactSeller": "Contact Seller",
+    "payment": "Payment Methods"
+  },
+  "payment": {
+    "title": "Payment Methods",
+    "cash": "Cash",
+    "cashCity": "City for Cash",
+    "monobank": "Monobank",
+    "monobankLink": "Monobank Link",
+    "paypal": "PayPal",
+    "paypalLink": "PayPal Link",
+    "other": "Other Method",
+    "otherLink": "Link"
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "impressum": "Impressum",
+    "contact": "Contact",
+    "telegram": "Telegram"
+  },
+  "errors": {
+    "fieldRequired": "Field is required",
+    "invalidEmail": "Invalid email",
+    "passwordMismatch": "Passwords do not match",
+    "userExists": "User already exists",
+    "invalidCredentials": "Invalid credentials",
+    "notAuthorized": "Not authorized",
+    "notFound": "Not found"
+  }
+}

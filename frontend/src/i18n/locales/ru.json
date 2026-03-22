@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Главная",
+    "products": "Товары",
+    "createProduct": "Добавить товар",
+    "profile": "Профиль",
+    "myProducts": "Мои товары",
+    "login": "Вход",
+    "logout": "Выход",
+    "register": "Регистрация",
+    "language": "Язык"
+  },
+  "home": {
+    "title": "UkrMarket - Маркетплейс украинцев в Германии",
+    "subtitle": "Покупайте и продавайте товары в своей общине",
+    "searchPlaceholder": "Поиск товаров...",
+    "search": "Поиск",
+    "categories": "Категории"
+  },
+  "auth": {
+    "username": "Имя пользователя",
+    "password": "Пароль",
+    "login": "Вход",
+    "register": "Регистрация",
+    "createAccount": "Создать аккаунт",
+    "alreadyHaveAccount": "Уже есть аккаунт?",
+    "noAccount": "Еще нет аккаунта?",
+    "passwordRequired": "Пароль обязателен",
+    "minLength": "Минимум 6 символов",
+    "success": "Успешно!",
+    "error": "Ошибка"
+  },
+  "product": {
+    "title": "Название товара",
+    "description": "Описание",
+    "price": "Цена",
+    "currency": "Валюта",
+    "category": "Категория",
+    "photos": "Фото (минимум 1)",
+    "telegram": "Никнейм Telegram",
+    "city": "Город",
+    "add": "Добавить товар",
+    "edit": "Редактировать",
+    "delete": "Удалить",
+    "view": "Просмотры",
+    "seller": "Продавец",
+    "contactSeller": "Связаться с продавцом",
+    "payment": "Способы оплаты"
+  },
+  "payment": {
+    "title": "Способы оплаты",
+    "cash": "Наличные",
+    "cashCity": "Город для наличных",
+    "monobank": "Monobank",
+    "monobankLink": "Ссылка Monobank",
+    "paypal": "PayPal",
+    "paypalLink": "Ссылка PayPal",
+    "other": "Другой способ",
+    "otherLink": "Ссылка"
+  },
+  "footer": {
+    "privacy": "Конфиденциальность",
+    "impressum": "Выходные данные",
+    "contact": "Контакт",
+    "telegram": "Telegram"
+  },
+  "errors": {
+    "fieldRequired": "Поле обязательно",
+    "invalidEmail": "Неверный адрес электронной почты",
+    "passwordMismatch": "Пароли не совпадают",
+    "userExists": "Пользователь уже существует",
+    "invalidCredentials": "Неверные учетные данные",
+    "notAuthorized": "Не авторизовано",
+    "notFound": "Не найдено"
+  }
+}
